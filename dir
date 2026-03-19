@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>سياسة الخصوصية — إنجليزيتي</title>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --primary: #1A7A6E;
+    --primary-dark: #0D4A42;
+    --primary-light: #E8F5F3;
+    --accent: #FF7043;
+    --text: #1C2B28;
+    --text-light: #5A7570;
+    --border: #D0E8E4;
+    --white: #FFFFFF;
+    --bg: #F4F8F7;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Tajawal', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    direction: rtl;
+    line-height: 1.9;
+  }
+
+  /* ── HEADER ── */
+  header {
+    background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%);
+    padding: 48px 24px 40px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  header::before {
+    content: '';
+    position: absolute;
+    width: 400px; height: 400px;
+    border-radius: 50%;
+    border: 1px solid rgba(255,255,255,0.07);
+    top: -200px; right: -100px;
+  }
+
+  header::after {
+    content: '';
+    position: absolute;
+    width: 300px; height: 300px;
+    border-radius: 50%;
+    border: 1px solid rgba(255,255,255,0.05);
+    bottom: -150px; left: -60px;
+  }
+
+  .header-icon {
+    font-size: 52px;
+    display: block;
+    margin-bottom: 14px;
+  }
+
+  header h1 {
+    font-size: 32px;
+    font-weight: 800;
+    color: white;
+    margin-bottom: 8px;
+  }
+
+  header p {
+    font-size: 16px;
+    color: rgba(255,255,255,0.75);
+    font-weight: 400;
+  }
+
+  .header-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 50px;
+    padding: 6px 18px;
+    font-size: 13px;
+    color: rgba(255,255,255,0.9);
+    font-weight: 600;
+    margin-top: 16px;
+  }
+
+  /* ── LAYOUT ── */
+  .container {
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 40px 24px 80px;
+  }
+
+  /* ── SUMMARY BOX ── */
+  .summary-box {
+    background: var(--primary-light);
+    border: 1px solid var(--border);
+    border-right: 4px solid var(--primary);
+    border-radius: 16px;
+    padding: 24px 28px;
+    margin-bottom: 36px;
+    font-size: 16px;
+    color: var(--primary-dark);
+    font-weight: 500;
+    line-height: 1.8;
+  }
+
+  .summary-box strong {
+    font-weight: 800;
+    color: var(--primary);
+  }
+
+  /* ── SECTION ── */
+  .section {
+    background: var(--white);
+    border-radius: 18px;
+    padding: 32px 36px;
+    margin-bottom: 20px;
+    border: 1px solid var(--border);
+    box-shadow: 0 2px 12px rgba(26,122,110,0.05);
+  }
+
+  .section-header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 18px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .section-icon {
+    width: 44px; height: 44px;
+    border-radius: 12px;
+    background: var(--primary-light);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    flex-shrink: 0;
+  }
+
+  .section h2 {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--primary-dark);
+  }
+
+  .section p {
+    font-size: 16px;
+    color: var(--text);
+    line-height: 1.9;
+    margin-bottom: 12px;
+  }
+
+  .section p:last-child { margin-bottom: 0; }
+
+  .section ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 8px;
+  }
+
+  .section ul li {
+    font-size: 16px;
+    color: var(--text);
+    padding: 8px 0;
+    padding-right: 24px;
+    position: relative;
+    border-bottom: 1px dashed var(--border);
+  }
+
+  .section ul li:last-child { border-bottom: none; }
+
+  .section ul li::before {
+    content: '✓';
+    position: absolute;
+    right: 0;
+    color: var(--primary);
+    font-weight: 700;
+  }
+
+  .highlight {
+    background: var(--primary-light);
+    border-radius: 8px;
+    padding: 14px 18px;
+    margin-top: 12px;
+    font-size: 15px;
+    color: var(--primary-dark);
+    font-weight: 500;
+    border-right: 3px solid var(--primary);
+  }
+
+  /* ── CONTACT ── */
+  .contact-box {
+    background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+    border-radius: 18px;
+    padding: 32px 36px;
+    text-align: center;
+    color: white;
+    margin-top: 32px;
+  }
+
+  .contact-box h2 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 10px;
+  }
+
+  .contact-box p {
+    font-size: 15px;
+    color: rgba(255,255,255,0.85);
+    margin-bottom: 18px;
+  }
+
+  .contact-email {
+    display: inline-block;
+    background: rgba(255,255,255,0.15);
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 50px;
+    padding: 10px 28px;
+    font-size: 15px;
+    font-weight: 600;
+    color: white;
+    text-decoration: none;
+    direction: ltr;
+  }
+
+  /* ── FOOTER ── */
+  footer {
+    text-align: center;
+    padding: 32px 24px;
+    font-size: 14px;
+    color: var(--text-light);
+    border-top: 1px solid var(--border);
+  }
+
+  footer strong { color: var(--primary); }
+
+  /* ── DATE BADGE ── */
+  .date-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 28px;
+    font-size: 14px;
+    color: var(--text-light);
+    font-weight: 500;
+  }
+
+  .date-row span {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 50px;
+    padding: 6px 16px;
+    font-size: 13px;
+  }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <span class="header-icon">🔒</span>
+  <h1>سياسة الخصوصية</h1>
+  <p>تطبيق إنجليزيتي — English Learning App</p>
+  <div class="header-badge">com.english.orgn.app</div>
+</header>
+
+<!-- CONTENT -->
+<div class="container">
+
+  <div class="date-row">
+    <span>📅 تاريخ السريان: مارس 2026</span>
+    <span>🔄 آخر تحديث: مارس 2026</span>
+  </div>
+
+  <!-- Summary -->
+  <div class="summary-box">
+    <strong>ملخص سريع:</strong> تطبيق إنجليزيتي لا يجمع أي بيانات شخصية، ولا يتطلب إنشاء حساب، ولا يشارك أي معلومات مع أطراف خارجية. جميع بياناتك تبقى على جهازك فقط.
+  </div>
+
+  <!-- 1 -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon">📋</div>
+      <h2>مقدمة</h2>
+    </div>
+    <p>
+      نرحب بك في تطبيق <strong>إنجليزيتي</strong>، تطبيق تعليمي مجاني مخصص لتعلم اللغة الإنجليزية للناطقين بالعربية.
+    </p>
+    <p>
+      تصف هذه السياسة كيفية تعاملنا مع بياناتك عند استخدامك للتطبيق. نلتزم بحماية خصوصيتك وضمان تجربة آمنة وشفافة.
+    </p>
+  </div>
+
+  <!-- 2 -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon">🚫</div>
+      <h2>البيانات التي لا نجمعها</h2>
+    </div>
+    <p>تطبيق إنجليزيتي <strong>لا يجمع</strong> أياً من البيانات التالية:</p>
+    <ul>
+      <li>الاسم أو البريد الإلكتروني أو أي بيانات هوية شخصية</li>
+      <li>رقم الهاتف أو العنوان البريدي</li>
+      <li>الموقع الجغرافي</li>
+      <li>بيانات الكاميرا أو الميكروفون</li>
+      <li>جهات الاتصال أو الرسائل</li>
+      <li>المعلومات المالية أو بيانات الدفع</li>
+      <li>بيانات تصفح الإنترنت</li>
+    </ul>
+    <div class="highlight">
+      ✅ لا يشترط التطبيق إنشاء حساب أو تسجيل الدخول لاستخدام أي ميزة.
+    </div>
+  </div>
+
+  <!-- 3 -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon">💾</div>
+      <h2>البيانات المحفوظة محلياً على جهازك</h2>
+    </div>
+    <p>يحفظ التطبيق البيانات التالية <strong>على جهازك فقط</strong> ولا تُرسل إلى أي خادم:</p>
+    <ul>
+      <li>العبارات والجمل التي تضيفها إلى المفضلة</li>
+      <li>تفضيلات التطبيق إن وُجدت</li>
+    </ul>
+    <div class="highlight">
+      🔒 هذه البيانات لا تُغادر جهازك وتُحذف تلقائياً عند إلغاء تثبيت التطبيق.
+    </div>
+  </div>
+
+  <!-- 4 -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon">🌐</div>
+      <h2>الأذونات المطلوبة</h2>
+    </div>
+    <p>يطلب التطبيق الأذونات التالية فقط عند الحاجة:</p>
+    <ul>
+      <li><strong>الإنترنت:</strong> لا يعمل التطبيق في وضع أوفلاين الكامل — يُستخدم فقط لتشغيل ميزة النطق الصوتي على بعض الأجهزة</li>
+      <li><strong>TTS (تحويل النص إلى كلام):</strong> لتشغيل ميزة النطق الصوتي للكلمات والجمل الإنجليزية، ويعمل عبر النظام الداخلي للجهاز</li>
+    </ul>
+    <div class="highlight">
+      ⚠️ لا يُطلب إذن الوصول إلى الميكروفون أو الكاميرا أو الملفات أو الموقع الجغرافي.
+    </div>
+  </div>
+
+  <!-- 5 -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon">🤝</div>
+      <h2>مشاركة البيانات مع أطراف ثالثة</h2>
+    </div>
+    <p>
+      <strong>لا نشارك أي بيانات</strong> مع أي طرف ثالث لأي غرض كان، بما في ذلك:
+    </p>
+    <ul>
+      <li>شركات الإعلانات</li>
+      <li>شركات التحليلات</li>
+      <li>الجهات الحكومية أو القانونية (إلا عند الإلزام القانوني)</li>
+      <li>أي مزودي خدمة خارجيين</li>
+    </ul>
+  </div>
+
+  <!-- 6 -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon">👶</div>
+      <h2>خصوصية الأطفال</h2>
+    </div>
+    <p>
+      تطبيق إنجليزيتي مناسب لجميع الفئات العمرية بما فيها الأطفال. نظراً لعدم جمعنا لأي بيانات شخصية، فإن التطبيق آمن تماماً للاستخدام من قِبل الأطفال دون الثالثة عشرة من العمر.
+    </p>
+    <div class="highlight">
+      ✅ يتوافق التطبيق مع قانون COPPA الأمريكي لحماية خصوصية الأطفال عبر الإنترنت.
+    </div>
+  </div>
+
+  <!-- 7 -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon">🔐</div>
+      <h2>أمان البيانات</h2>
+    </div>
+    <p>
+      بما أن التطبيق لا يرسل أي بيانات إلى خوادم خارجية، فإن جميع معلوماتك محمية بالكامل داخل بيئة نظام Android الآمنة على جهازك.
+    </p>
+    <p>
+      لا توجد قاعدة بيانات سحابية، ولا خوادم، ولا اتصالات شبكية تحمل معلوماتك الشخصية.
+    </p>
+  </div>
+
+  <!-- 8 -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon">🔄</div>
+      <h2>التحديثات على هذه السياسة</h2>
+    </div>
+    <p>
+      قد نقوم بتحديث سياسة الخصوصية هذه من وقت لآخر. سيتم الإشعار بأي تغييرات جوهرية عبر تحديث التطبيق على متجر Google Play.
+    </p>
+    <p>
+      تاريخ آخر تحديث لهذه السياسة: <strong>مارس 2026</strong>.
+    </p>
+  </div>
+
+  <!-- 9 -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon">⚖️</div>
+      <h2>الامتثال القانوني</h2>
+    </div>
+    <p>تلتزم هذه السياسة بمتطلبات:</p>
+    <ul>
+      <li>سياسة برنامج مطوري Google Play</li>
+      <li>اللائحة الأوروبية العامة لحماية البيانات (GDPR)</li>
+      <li>قانون حماية خصوصية المستهلك في كاليفورنيا (CCPA)</li>
+      <li>قانون حماية خصوصية الأطفال على الإنترنت (COPPA)</li>
+    </ul>
+  </div>
+
+  <!-- Contact -->
+  <div class="contact-box">
+    <h2>📬 تواصل معنا</h2>
+    <p>إذا كان لديك أي سؤال حول سياسة الخصوصية أو التطبيق، يسعدنا سماعك</p>
+    <a href="mailto:abdoollah.al@gmail.com" class="contact-email">
+      abdoollah.al@gmail.com
+    </a>
+  </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 <strong>إنجل�
